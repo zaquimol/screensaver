@@ -1,1 +1,38 @@
-/* Add styles here */
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Google Sans", sans-serif;
+  color: white;
+  background-color: black;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 2s ease-in-out;
+  height: 100vh;
+  width: 100vw;
+}
+
+.info-container {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+#weather {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.5rem;
+}
+
+#weather img {
+  width: 20px;
+  height: 20px;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+}

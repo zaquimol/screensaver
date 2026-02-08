@@ -1,0 +1,18 @@
+{
+  "name": "screensaver",
+  "version": "1.0.0",
+  "description": "A Google-style screensaver.",
+  "main": "main.js",
+  "scripts": {
+    "build": "babel . --out-dir dist --presets=@babel/preset-env --ignore 'node_modules,dist'",
+    "deploy": "npm run build && firebase deploy --only hosting"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^7.24.5",
+    "@babel/core": "^7.24.5",
+    "@babel/preset-env": "^7.24.5"
+  }
+}
